@@ -1,6 +1,6 @@
 # 👋🏼 Hi!
 
-Welkom op de repository van onze website.
+Welkom op de Wiki van de repository van onze website.
 
 Wij hebben als opdrachtgever de Hallen, en ons groepje bestaat uit Bibek, Koen en Ryan.
 

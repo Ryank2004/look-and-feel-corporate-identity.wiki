@@ -10,6 +10,10 @@ We hebben besloten deze keer voor een mobile first aanpak te gaan. Dit lijkt ons
 
 # 🧭 Navigation
 
+## 🏠 Home
+
+> [📦 Inhoud](https://github.com/itsValyria/look-and-feel-living-styleguide/wiki/%F0%9F%93%A6-Inhoud)
+
 ## 🌱 Development Lifecycle
 
 >[analyseren](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Analyseren)

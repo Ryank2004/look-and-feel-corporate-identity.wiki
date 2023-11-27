@@ -1,6 +1,6 @@
 ## 🏠 Home
 
-> [📦 Inhoud](https://github.com/itsValyria/look-and-feel-living-styleguide/wiki/%F0%9F%93%A6-Inhoud)
+> [📦 Inhoud]
 
 ## 🌱 Development Lifecycle
 

@@ -1,6 +1,6 @@
 ## 🏠 Home
 
-> [📦 Inhoud]
+> [📦 Inhoud](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Inhoud)
 
 ## 🌱 Development Lifecycle
 

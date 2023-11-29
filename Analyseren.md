@@ -4,6 +4,10 @@ De living styleguide kan je hier terugvinden https://itsvalyria.github.io/look-a
 
 We zijn de website weer helemaal opnieuw begonnen, dus we hebben niet gekeken naar wat er aangepast moest worden.
 Dat zou betekenen dat we het oude design gebruiken, maar aanpassen door ons aan de styleguide te houden. Dat is dus niet het geval.
-De volgende stap is ontwerpen en gebruik maken van de styleguide.
+
+Als user story hebben we dat wij een overzichtspagina maken voor vraag en aanbod. De opdrachtgever wilt graag een soort "marktplaats" achtige site voor services die buurtbewoners kunnen verlenen.
+
+Het doel van deze sprint is om deze user story te maken en ons houden aan de styleguide.
+
 
 

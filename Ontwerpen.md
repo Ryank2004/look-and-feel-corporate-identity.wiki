@@ -1,6 +1,7 @@
 ## Ontwerp 1
 
 Nadat we een beter beeld hadden gekregen over hoe de site in elkaar zou moeten zitten zijn we begonnen met schetsen. Iedereen heeft een paar schetsen gemaakt en uiteindelijk hebben we alle 4 een breakdown schets van onze eigen favoriete schets. Hier zagen we dat iedereen dezelfde indeling had qua header, subnav en main en wisten we dat we voor nu voor dit design wilden gaan.
+![270937732-0bc26fc7-046c-473d-923e-67aaa9b1aa3f](https://github.com/Ryank2004/look-and-feel-corporate-identity/assets/25478764/f5f00bc2-3263-4ac3-bb36-db38731cb238)
 
 
 ## Ontwerp Prototype 2

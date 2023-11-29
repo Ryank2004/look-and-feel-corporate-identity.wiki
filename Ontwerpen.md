@@ -1,2 +1,11 @@
-We zijn begonnen met het maken van een mobiele design en vanuit daar een tablet en desktop versie.
-<img src="https://github.com/Ryank2004/look-and-feel-corporate-id/IMG_0160.jpg" width="300">
+## Mobile design
+
+Zoals je kan zien hebben ik het logo uit de style guide overgenomen.
+ik gebruik ook dezelfde groene underline animation voor de buttons.
+Ook maak ik gebruik van Google Icons, zoals in de style guide.
+
+De kaart van google kunnen we via Google Maps embed API maken.
+Dan krijg je een werkende kaart, hiervoor heb je wel een API key nodig.
+
+
+![IMG_0160](https://github.com/Ryank2004/look-and-feel-corporate-identity/assets/25478764/bdd2d5b4-ab2d-4db1-b730-95d2b0487ecf)

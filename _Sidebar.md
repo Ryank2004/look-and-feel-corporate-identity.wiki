@@ -5,5 +5,5 @@
 ## 🌱 Development Lifecycle
 
 > [🔍 Analyseren](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Analyseren) <br>
-> [✏️ Ontwerpen]
+> [✏️ Ontwerpen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Ontwerpen) <br>
 > [🏗️ Bouwen](https://github

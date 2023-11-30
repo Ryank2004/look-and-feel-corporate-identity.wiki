@@ -12,13 +12,13 @@ Onze Lighthouse test heeft een score van 81 gekregen. Dat is nog niet geweldig, 
 
 Door de test zijn we erachter gekomen dat het contrast van de twee belangrijkste kleuren op onze site niet een goed contrast hebben.
 
-image
+!https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/3ff3ea4b-7908-4301-aaef-49fe4491401b
 
 De witte kleur op de donkerblauwe heeft een goed contrast, maar die groene kleur heeft geen goed contrast op de donkerblauwe achtergrond. Dit kunnen we oplossen door de groene tekst gewoon wit te laten, of een andere kleur op de achtergrond te zetten.
 
 # Links
 
-image
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/c3f681d0-a4a8-47f0-b461-2f75854ed215)
 
 Ook moeten de links uit onze site een goede naam hebben. Zodat mensen met een screenreader weten waar ze heen gaan wanneer ze op de link klikken. De links die niet aan de goede toegankelijkheid voldoen zijn de icoontjes in de footer; deze leiden naar een Facebook en Instagram website. In images zet je altijd een alt atribuut, zodat mensen die het plaatje niet kunnen zien alsnog weten wat er te zien is. Als dit ook word toegevoegd in de svg van deze links, dan zal dit geen toegankelijkheidsprobleem meer zijn.
 

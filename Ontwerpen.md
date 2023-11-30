@@ -2,7 +2,8 @@
 
 Zoals je kan zien hebben ik het logo uit de style guide overgenomen.
 ik gebruik dezelfde groene underline animation voor de buttons.
-Ook maak ik gebruik van Google Icons, zoals in de style guide.
+We gebruiken Heading 1 en Heading 2 uit de styleguide
+Ook maak ik gebruik van Google Icons.
 
 De kaart van google kunnen we via Google Maps embed API maken.
 Dan krijg je een werkende kaart, hiervoor heb je wel een API key nodig.

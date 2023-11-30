@@ -12,7 +12,7 @@ Onze Lighthouse test heeft een score van 81 gekregen. Dat is nog niet geweldig, 
 
 Door de test zijn we erachter gekomen dat het contrast van de twee belangrijkste kleuren op onze site niet een goed contrast hebben.
 
-!https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/3ff3ea4b-7908-4301-aaef-49fe4491401b
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/3ff3ea4b-7908-4301-aaef-49fe4491401b)
 
 De witte kleur op de donkerblauwe heeft een goed contrast, maar die groene kleur heeft geen goed contrast op de donkerblauwe achtergrond. Dit kunnen we oplossen door de groene tekst gewoon wit te laten, of een andere kleur op de achtergrond te zetten.
 

@@ -1,7 +1,7 @@
 ## Mobile design
 
 Zoals je kan zien hebben ik het logo uit de style guide overgenomen.
-ik gebruik ook dezelfde groene underline animation voor de buttons.
+ik gebruik dezelfde groene underline animation voor de buttons.
 Ook maak ik gebruik van Google Icons, zoals in de style guide.
 
 De kaart van google kunnen we via Google Maps embed API maken.

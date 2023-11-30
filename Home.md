@@ -23,3 +23,5 @@ We hebben besloten deze keer voor een mobile first aanpak te gaan. Dit lijkt ons
 >[🧪 Testen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Testen) <br>
 
 ## Sprint review
+
+>[👨🏻‍💼 Sprint review](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Sprint-review)

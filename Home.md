@@ -18,4 +18,5 @@ We hebben besloten deze keer voor een mobile first aanpak te gaan. Dit lijkt ons
 
 >[🔍 Analyseren](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Analyseren) <br>
 >[✏️ Ontwerpen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Ontwerpen) <br>
-.[🔨 Bouwen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Bouwen) <br>
+>[🔨 Bouwen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Bouwen) <br>
+>[📲 Integreren](

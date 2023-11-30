@@ -9,3 +9,7 @@
 > [🔨 Bouwen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Bouwen) <br>
 >[📲 Integreren](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Integreren) <br>
 >[🧪 Testen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Testen) <br>
+
+## Sprint review
+
+>[👨🏻‍💼 Sprint review](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Sprint-review)

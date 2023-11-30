@@ -8,7 +8,7 @@ Onze Lighthouse test heeft een score van 81 gekregen. Dat is nog niet geweldig, 
 
 # Contrast
 
-[image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/a082f689-f6dc-45f6-86e2-fffe607378b2)
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/a082f689-f6dc-45f6-86e2-fffe607378b2)
 
 Door de test zijn we erachter gekomen dat het contrast van de twee belangrijkste kleuren op onze site niet een goed contrast hebben.
 

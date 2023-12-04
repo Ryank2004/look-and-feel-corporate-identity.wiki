@@ -1,11 +1,11 @@
 ## 🏠 Home
 
-> [📦 Inhoud](https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/Inhoud)
+> [📦 Inhoud](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Inhoud)
 
 ## 🌱 Development Lifecycle
 
-> [🔍 Analyseren](https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/Analyseren) <br>
-> [✏️ Ontwerpen](https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/Ontwerpen) <br>
-> [🔨 Bouwen](https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/Bouwen) <br>
->[📲 Integreren](https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/Integreren) <br>
->[🧪 Testen](https://github.com/Ryank2004/fix-the-flow-interactive-website/wiki/testen) <br>
+> [🔍 Analyseren](https://github.com/Ryank2004/look-and-feel-corporate-identitywiki/Analyseren) <br>
+> [✏️ Ontwerpen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Ontwerpen) <br>
+> [🔨 Bouwen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Bouwen) <br>
+>[📲 Integreren](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/Integreren) <br>
+>[🧪 Testen](https://github.com/Ryank2004/look-and-feel-corporate-identity/wiki/testen) <br>
